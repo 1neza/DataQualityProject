@@ -1,0 +1,86 @@
+/* Global Background and Typography */
+.main { 
+    background-color: #f8fafc; 
+    padding: 0rem 1rem; 
+}
+
+h1 { 
+    color: #1e293b; 
+    font-weight: 800; 
+    letter-spacing: -0.02em; 
+}
+
+h2, h3 { 
+    color: #334155; 
+    font-weight: 600; 
+}
+
+/* Clean Metric Cards */
+[data-testid="stMetric"] {
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgb(1, 135, 231);
+    border: 1px solid #006af4;
+}
+
+[data-testid="stMetricValue"] { 
+    color: #e7e7e7; 
+    font-weight: 700; 
+}
+
+/* Elegant Tabs */
+.stTabs [data-baseweb="tab-list"] { 
+    gap: 10px; 
+    background-color: transparent; 
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 45px;
+    padding: 0 24px;
+    background-color: #dde3e9;
+    border-radius: 8px;
+    color: #000408;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #043893 !important;
+    color: #e4e4e8 !important;
+    box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+}
+
+/* Custom Cards for Messages */
+.info-card { 
+    background-color: #ffffff; 
+    padding: 1.5rem; 
+    border-radius: 12px; 
+    border-left: 5px solid #4f46e5; 
+    margin: 1rem 0; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+}
+
+.warning-card { 
+    background-color: #fffbeb; 
+    padding: 1.5rem; 
+    border-radius: 12px; 
+    border-left: 5px solid #f59e0b; 
+    color: #92400e; 
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 8px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}

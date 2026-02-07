@@ -1,0 +1,111 @@
+timestamp,order_id,customer,issue_detected,invalid_value,severity
+2026-02-04 20:32:12,15,Benjamin Smith,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: benjamin.smith15_at_example.com,benjamin.smith15_at_example.com,MEDIUM
+2026-02-04 20:32:12,20,Emma Williams,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -39.58,-39.58,HIGH
+2026-02-04 20:32:12,30,Amelia Taylor,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: amelia.taylor30_at_example.com,amelia.taylor30_at_example.com,MEDIUM
+2026-02-04 20:32:12,40,Evelyn Davis,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -28.14,-28.14,HIGH
+2026-02-04 20:32:12,45,Noah Moore,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: noah.moore45_at_example.com,noah.moore45_at_example.com,MEDIUM
+2026-02-04 20:32:12,50,Oliver Moore,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",20.24,MEDIUM
+2026-02-04 20:32:12,60,Mia Jackson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: mia.jackson60_at_example.com,mia.jackson60_at_example.com,MEDIUM
+2026-02-04 20:32:13,75,Isabella Miller,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: isabella.miller75_at_example.com,isabella.miller75_at_example.com,MEDIUM
+2026-02-04 20:32:13,80,Harper Jones,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -56.72,-56.72,HIGH
+2026-02-04 20:32:13,90,Theodore Garcia,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: theodore.garcia90_at_example.com,theodore.garcia90_at_example.com,MEDIUM
+2026-02-04 20:32:13,100,Noah Jones,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -25.38,-25.38,HIGH
+2026-02-04 20:32:13,105,Noah Jones,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: noah.jones105_at_example.com,noah.jones105_at_example.com,MEDIUM
+2026-02-04 20:32:13,120,Sophia Hernandez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: sophia.hernandez120_at_example.com,sophia.hernandez120_at_example.com,MEDIUM
+2026-02-04 20:32:13,135,William Wilson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: william.wilson135_at_example.com,william.wilson135_at_example.com,MEDIUM
+2026-02-04 20:32:13,140,William Moore,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -14.05,-14.05,HIGH
+2026-02-04 20:32:13,150,Isabella Williams,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: isabella.williams150_at_example.com,isabella.williams150_at_example.com,MEDIUM
+2026-02-04 20:32:13,160,Theodore Smith,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -34.48,-34.48,HIGH
+2026-02-04 20:32:13,165,Benjamin Brown,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: benjamin.brown165_at_example.com,benjamin.brown165_at_example.com,MEDIUM
+2026-02-04 20:32:14,180,Lucas Wilson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: lucas.wilson180_at_example.com,lucas.wilson180_at_example.com,MEDIUM
+2026-02-04 20:32:14,195,Harper Jackson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.jackson195_at_example.com,harper.jackson195_at_example.com,MEDIUM
+2026-02-04 20:32:14,200,Noah Wilson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -57.21,-57.21,HIGH
+2026-02-04 20:32:14,210,Liam Johnson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: liam.johnson210_at_example.com,liam.johnson210_at_example.com,MEDIUM
+2026-02-04 20:32:14,220,Harper Williams,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -32.63,-32.63,HIGH
+2026-02-04 20:32:14,225,Olivia Anderson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: olivia.anderson225_at_example.com,olivia.anderson225_at_example.com,MEDIUM
+2026-02-04 20:32:14,240,Ava Hernandez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: ava.hernandez240_at_example.com,ava.hernandez240_at_example.com,MEDIUM
+2026-02-04 20:32:14,250,Lucas Williams,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",292.8,MEDIUM
+2026-02-04 20:32:14,255,Olivia Davis,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: olivia.davis255_at_example.com,olivia.davis255_at_example.com,MEDIUM
+2026-02-04 20:32:14,260,Lucas Moore,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -49.19,-49.19,HIGH
+2026-02-04 20:32:14,270,Lucas Smith,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: lucas.smith270_at_example.com,lucas.smith270_at_example.com,MEDIUM
+2026-02-04 20:32:15,280,Charlotte Jackson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -31.08,-31.08,HIGH
+2026-02-04 20:32:15,285,Harper Williams,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.williams285_at_example.com,harper.williams285_at_example.com,MEDIUM
+2026-02-04 20:32:15,300,Harper Johnson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.johnson300_at_example.com,harper.johnson300_at_example.com,MEDIUM
+2026-02-04 20:32:15,315,Emma Rodriguez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: emma.rodriguez315_at_example.com,emma.rodriguez315_at_example.com,MEDIUM
+2026-02-04 20:32:15,320,Liam Martinez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -33.86,-33.86,HIGH
+2026-02-04 20:32:15,330,Emma Miller,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: emma.miller330_at_example.com,emma.miller330_at_example.com,MEDIUM
+2026-02-04 20:32:15,340,Olivia Lopez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -13.53,-13.53,HIGH
+2026-02-04 20:32:15,345,Henry Rodriguez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.rodriguez345_at_example.com,henry.rodriguez345_at_example.com,MEDIUM
+2026-02-04 20:32:15,350,William Miller,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",73.39,MEDIUM
+2026-02-04 20:32:15,360,Liam Wilson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: liam.wilson360_at_example.com,liam.wilson360_at_example.com,MEDIUM
+2026-02-04 20:32:15,375,Harper Gonzalez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.gonzalez375_at_example.com,harper.gonzalez375_at_example.com,MEDIUM
+2026-02-04 20:32:16,380,Elijah Davis,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -46.52,-46.52,HIGH
+2026-02-04 20:32:16,390,Mia Wilson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: mia.wilson390_at_example.com,mia.wilson390_at_example.com,MEDIUM
+2026-02-04 20:32:16,400,Sophia Johnson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -18.61,-18.61,HIGH
+2026-02-04 20:32:16,405,Emma Davis,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: emma.davis405_at_example.com,emma.davis405_at_example.com,MEDIUM
+2026-02-04 20:32:16,420,Henry Hernandez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.hernandez420_at_example.com,henry.hernandez420_at_example.com,MEDIUM
+2026-02-04 20:32:16,435,Liam Gonzalez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: liam.gonzalez435_at_example.com,liam.gonzalez435_at_example.com,MEDIUM
+2026-02-04 20:32:16,440,Benjamin Lopez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -59.87,-59.87,HIGH
+2026-02-04 20:32:16,450,Liam Martin,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: liam.martin450_at_example.com,liam.martin450_at_example.com,MEDIUM
+2026-02-04 20:32:16,460,Sophia Thomas,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -14.92,-14.92,HIGH
+2026-02-04 20:32:16,465,Sophia Thomas,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: sophia.thomas465_at_example.com,sophia.thomas465_at_example.com,MEDIUM
+2026-02-04 20:32:16,480,Amelia Smith,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: amelia.smith480_at_example.com,amelia.smith480_at_example.com,MEDIUM
+2026-02-04 20:32:17,495,Oliver Smith,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: oliver.smith495_at_example.com,oliver.smith495_at_example.com,MEDIUM
+2026-02-04 20:32:17,500,Harper Hernandez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -36.72,-36.72,HIGH
+2026-02-04 20:41:23,501,Bad Email User,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: no_at_symbol.com,no_at_symbol.com,MEDIUM
+2026-02-04 20:41:23,502,Negative Price User,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -100.0,-100.0,HIGH
+2026-02-04 20:41:23,503,Wrong Status User,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: exploding",25.0,MEDIUM
+2026-02-04 20:55:39,15,Olivia Taylor,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: olivia.taylor15_at_example.com,olivia.taylor15_at_example.com,MEDIUM
+2026-02-04 20:55:39,20,Mia Rodriguez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -22.52,-22.52,HIGH
+2026-02-04 20:55:39,30,Ava Martin,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: ava.martin30_at_example.com,ava.martin30_at_example.com,MEDIUM
+2026-02-04 20:55:39,40,Ava Johnson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -13.88,-13.88,HIGH
+2026-02-04 20:55:39,45,Olivia Gonzalez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: olivia.gonzalez45_at_example.com,olivia.gonzalez45_at_example.com,MEDIUM
+2026-02-04 20:55:39,50,Lucas Martinez,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",434.37,MEDIUM
+2026-02-04 20:55:39,60,Henry Garcia,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.garcia60_at_example.com,henry.garcia60_at_example.com,MEDIUM
+2026-02-04 20:55:39,75,Emma Lopez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: emma.lopez75_at_example.com,emma.lopez75_at_example.com,MEDIUM
+2026-02-04 20:55:39,80,Theodore Rodriguez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -41.23,-41.23,HIGH
+2026-02-04 20:55:39,90,Henry Anderson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.anderson90_at_example.com,henry.anderson90_at_example.com,MEDIUM
+2026-02-04 20:55:39,100,Evelyn Jones,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50.05,-50.05,HIGH
+2026-02-04 20:55:39,105,Elijah Anderson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: elijah.anderson105_at_example.com,elijah.anderson105_at_example.com,MEDIUM
+2026-02-04 20:55:40,120,Oliver Thomas,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: oliver.thomas120_at_example.com,oliver.thomas120_at_example.com,MEDIUM
+2026-02-04 20:55:40,135,James Davis,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: james.davis135_at_example.com,james.davis135_at_example.com,MEDIUM
+2026-02-04 20:55:40,140,Henry Smith,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -14.73,-14.73,HIGH
+2026-02-04 20:55:40,150,Harper Williams,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.williams150_at_example.com,harper.williams150_at_example.com,MEDIUM
+2026-02-04 20:55:40,160,Noah Johnson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -18.77,-18.77,HIGH
+2026-02-04 20:55:40,165,Evelyn Martinez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: evelyn.martinez165_at_example.com,evelyn.martinez165_at_example.com,MEDIUM
+2026-02-04 20:55:40,180,Mia Jackson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: mia.jackson180_at_example.com,mia.jackson180_at_example.com,MEDIUM
+2026-02-04 20:55:40,195,Evelyn Lopez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: evelyn.lopez195_at_example.com,evelyn.lopez195_at_example.com,MEDIUM
+2026-02-04 20:55:40,200,Henry Brown,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -54.4,-54.4,HIGH
+2026-02-04 20:55:41,210,Oliver Thomas,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: oliver.thomas210_at_example.com,oliver.thomas210_at_example.com,MEDIUM
+2026-02-04 20:55:41,220,Amelia Thomas,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -24.79,-24.79,HIGH
+2026-02-04 20:55:41,225,Theodore Davis,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: theodore.davis225_at_example.com,theodore.davis225_at_example.com,MEDIUM
+2026-02-04 20:55:41,240,William Smith,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: william.smith240_at_example.com,william.smith240_at_example.com,MEDIUM
+2026-02-04 20:55:41,250,William Brown,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",364.39,MEDIUM
+2026-02-04 20:55:41,255,Noah Brown,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: noah.brown255_at_example.com,noah.brown255_at_example.com,MEDIUM
+2026-02-04 20:55:41,260,Mia Davis,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -19.67,-19.67,HIGH
+2026-02-04 20:55:41,270,Ava Wilson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: ava.wilson270_at_example.com,ava.wilson270_at_example.com,MEDIUM
+2026-02-04 20:55:41,280,Harper Jones,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -36.94,-36.94,HIGH
+2026-02-04 20:55:41,285,Sophia Jackson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: sophia.jackson285_at_example.com,sophia.jackson285_at_example.com,MEDIUM
+2026-02-04 20:55:41,300,Amelia Miller,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: amelia.miller300_at_example.com,amelia.miller300_at_example.com,MEDIUM
+2026-02-04 20:55:42,315,Oliver Jones,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: oliver.jones315_at_example.com,oliver.jones315_at_example.com,MEDIUM
+2026-02-04 20:55:42,320,Henry Johnson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -40.86,-40.86,HIGH
+2026-02-04 20:55:42,330,Sophia Thomas,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: sophia.thomas330_at_example.com,sophia.thomas330_at_example.com,MEDIUM
+2026-02-04 20:55:42,340,Sophia Johnson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50.23,-50.23,HIGH
+2026-02-04 20:55:42,345,Ava Anderson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: ava.anderson345_at_example.com,ava.anderson345_at_example.com,MEDIUM
+2026-02-04 20:55:42,350,William Smith,"Column 'status' failed element-wise validator number 0: isin(['completed', 'pending', 'shipped']) failure cases: voided_manually",176.49,MEDIUM
+2026-02-04 20:55:42,360,Henry Davis,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.davis360_at_example.com,henry.davis360_at_example.com,MEDIUM
+2026-02-04 20:55:42,375,Benjamin Gonzalez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: benjamin.gonzalez375_at_example.com,benjamin.gonzalez375_at_example.com,MEDIUM
+2026-02-04 20:55:42,380,Emma Davis,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -32.17,-32.17,HIGH
+2026-02-04 20:55:42,390,Henry Williams,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: henry.williams390_at_example.com,henry.williams390_at_example.com,MEDIUM
+2026-02-04 20:55:42,400,Liam Brown,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -35.31,-35.31,HIGH
+2026-02-04 20:55:42,405,James Anderson,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: james.anderson405_at_example.com,james.anderson405_at_example.com,MEDIUM
+2026-02-04 20:55:43,420,Sophia Hernandez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: sophia.hernandez420_at_example.com,sophia.hernandez420_at_example.com,MEDIUM
+2026-02-04 20:55:43,435,Harper Gonzalez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: harper.gonzalez435_at_example.com,harper.gonzalez435_at_example.com,MEDIUM
+2026-02-04 20:55:43,440,Liam Moore,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -14.66,-14.66,HIGH
+2026-02-04 20:55:43,450,Emma Taylor,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: emma.taylor450_at_example.com,emma.taylor450_at_example.com,MEDIUM
+2026-02-04 20:55:43,460,Henry Jackson,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -39.34,-39.34,HIGH
+2026-02-04 20:55:43,465,Evelyn Rodriguez,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: evelyn.rodriguez465_at_example.com,evelyn.rodriguez465_at_example.com,MEDIUM
+2026-02-04 20:55:43,480,Ava Thomas,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: ava.thomas480_at_example.com,ava.thomas480_at_example.com,MEDIUM
+2026-02-04 20:55:43,495,Evelyn Williams,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: evelyn.williams495_at_example.com,evelyn.williams495_at_example.com,MEDIUM
+2026-02-04 20:55:43,500,Lucas Lopez,Column 'total_price' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -35.78,-35.78,HIGH
+2026-02-07 17:50:48,505,Hellsa,Column 'email' failed element-wise validator number 0: str_contains('@') failure cases: wallaceexample.com,wallaceexample.com,MEDIUM
